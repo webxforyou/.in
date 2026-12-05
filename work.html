@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="MCWoUDn68iw4_zpkasxC47RSRQuYzcykU64bNuZwZ9s" />
+  <title>Website Samples &amp; Concepts | WebXForYou</title>
+  <meta
+    name="description"
+    content="Browse WebXForYou sample website concepts for retail boutiques, local services, and interactive UI, then request a similar build for your brand."
+  >
+  <link rel="canonical" href="https://webxforyou.github.io/.in/work.html">
+  <meta name="theme-color" content="#0e1013">
+  <meta property="og:site_name" content="WebXForYou">
+  <meta property="og:title" content="Website Samples &amp; Concepts | WebXForYou">
+  <meta property="og:description" content="Browse WebXForYou sample website concepts for retail boutiques, local services, and interactive UI, then request a similar build for your brand.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://webxforyou.github.io/.in/work.html">
+  <meta property="og:image" content="https://webxforyou.github.io/.in/assets/logo.png">
+  <meta property="og:image:alt" content="WebXForYou logo">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@WebXForYou">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="icon" type="image/png" href="./assets/logo.png">
+  <link rel="apple-touch-icon" href="./assets/logo.png">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body data-page="work">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="WebXForYou Home">
+        <span class="brand-mark">
+          <img
+            class="brand-logo"
+            src="./assets/logo.png"
+            alt=""
+            width="44"
+            height="44"
+            decoding="async"
+          >
+        </span>
+        <span class="brand-name">Web<span>X</span>ForYou</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a class="nav-link" href="index.html" data-nav-page="home">Home</a>
+        <a class="nav-link" href="work.html" data-nav-page="work">Work &amp; Samples</a>
+        <a class="nav-link" href="process.html" data-nav-page="process">Process &amp; Plans</a>
+        <a class="nav-link" href="contact.html" data-nav-page="contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn--primary btn--sm" href="contact.html">Start a Project</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-drawer"
+          aria-label="Open navigation menu"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="nav-drawer" id="nav-drawer" aria-hidden="true">
+    <nav class="nav-drawer-list" aria-label="Mobile Navigation">
+      <a class="nav-drawer-link" href="index.html" data-nav-page="home"><span>Home</span><span aria-hidden="true">→</span></a>
+      <a class="nav-drawer-link" href="work.html" data-nav-page="work"><span>Work &amp; Samples</span><span aria-hidden="true">→</span></a>
+      <a class="nav-drawer-link" href="process.html" data-nav-page="process"><span>Process &amp; Plans</span><span aria-hidden="true">→</span></a>
+      <a class="nav-drawer-link" href="contact.html" data-nav-page="contact"><span>Contact</span><span aria-hidden="true">→</span></a>
+    </nav>
+    <div class="nav-drawer-footer">
+      <a class="btn btn--primary" href="contact.html">Start a Project</a>
+      <a class="btn btn--secondary" href="mailto:webxforyou.in@gmail.com">webxforyou.in@gmail.com</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container" data-reveal>
+        <span class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          Samples &amp; Concepts
+        </span>
+        <h1>Explore WebXForYou Concepts Ready to Tailor to Your Brand</h1>
+        <p>
+          Filter by industry or UI style below. These are sample concepts, not client projects: each shows our layout and motion approach, ready for your own domain and visuals.
+        </p>
+      </div>
+    </section>
+
+    <!-- Category Filters & Sample Grid -->
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" data-reveal>
+          <div class="filter-group" role="group" aria-label="Filter sample concepts by category">
+            <button type="button" class="filter-btn is-active" data-filter-btn="all" aria-pressed="true">
+              All
+            </button>
+            <button type="button" class="filter-btn" data-filter-btn="retail" aria-pressed="false">
+              Retail &amp; Boutiques
+            </button>
+            <button type="button" class="filter-btn" data-filter-btn="services" aria-pressed="false">
+              Local Services
+            </button>
+            <button type="button" class="filter-btn" data-filter-btn="interactive" aria-pressed="false">
+              Interactive UI
+            </button>
+          </div>
+          <span class="filter-count" id="work-count" aria-live="polite">Showing 6 concepts</span>
+        </div>
+
+        <div class="grid grid-3" data-work-grid>
+          <!-- Sample 1: Retail & Boutiques -->
+          <article class="sample-card" data-sample-card data-category="retail" data-reveal>
+            <div class="sample-visual sample-visual--amber">
+              <div class="sample-visual-top">
+                <span class="sample-tag">Retail &amp; Boutiques</span>
+                <span class="sample-placeholder-pill">Sample Concept</span>
+              </div>
+              <div class="sample-mockup-bars" aria-hidden="true">
+                <div class="mockup-tiles mockup-tiles--shop"><i></i><i></i><i></i></div>
+                <div class="mockup-bar mockup-bar--amber"></div>
+                <div class="mockup-bar" style="width:86%;"></div>
+                <div class="mockup-bar" style="width:68%;"></div>
+              </div>
+            </div>
+            <div class="sample-body">
+              <h2 class="card-title">Verve &amp; Loom Boutique</h2>
+              <p>
+                Fashion &amp; lifestyle storefront concept featuring seasonal drop filters, tactile 3D product flip cards, and quick-inspect modals.
+              </p>
+              <div class="sample-note">
+                Placeholder demo — ready for your boutique catalog URL and product photography.
+              </div>
+              <div class="sample-actions">
+                <button type="button" class="btn btn--amber btn--sm" data-preview-sample="verve-loom-boutique">
+                  Preview Concept
+                </button>
+                <a class="btn btn--ghost btn--sm" href="contact.html?sample=Verve%20%26%20Loom%20Boutique&amp;type=Retail%20%2F%20Boutique%20Storefront">
+                  Request Similar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 2: Local Services -->
+          <article class="sample-card" data-sample-card data-category="services" data-reveal data-reveal-delay="1">
+            <div class="sample-visual sample-visual--lime">
+              <div class="sample-visual-top">
+                <span class="sample-tag">Local Services</span>
+                <span class="sample-placeholder-pill">Sample Concept</span>
+              </div>
+              <div class="sample-mockup-bars" aria-hidden="true">
+                <div class="mockup-tiles mockup-tiles--plans"><i></i><i></i><i></i></div>
+                <div class="mockup-bar mockup-bar--accent"></div>
+                <div class="mockup-bar" style="width:92%;"></div>
+                <div class="mockup-bar" style="width:58%;"></div>
+              </div>
+            </div>
+            <div class="sample-body">
+              <h2 class="card-title">PulseGrid Auto Spa</h2>
+              <p>
+                High-contrast local detailing showcase with package comparison cards, warranty badges, and direct quote routing.
+              </p>
+              <div class="sample-note">
+                Placeholder demo — adaptable for auto studios, home services, or salons.
+              </div>
+              <div class="sample-actions">
+                <button type="button" class="btn btn--primary btn--sm" data-preview-sample="pulsegrid-detailing">
+                  Preview Concept
+                </button>
+                <a class="btn btn--ghost btn--sm" href="contact.html?sample=PulseGrid%20Auto%20Spa&amp;type=Local%20Service%20Website">
+                  Request Similar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 3: Local Services -->
+          <article class="sample-card" data-sample-card data-category="services" data-reveal data-reveal-delay="2">
+            <div class="sample-visual sample-visual--lime">
+              <div class="sample-visual-top">
+                <span class="sample-tag">Local Services</span>
+                <span class="sample-placeholder-pill">Sample Concept</span>
+              </div>
+              <div class="sample-mockup-bars" aria-hidden="true">
+                <div class="mockup-tiles mockup-tiles--plans"><i></i><i></i><i></i></div>
+                <div class="mockup-bar mockup-bar--accent"></div>
+                <div class="mockup-bar" style="width:76%;"></div>
+                <div class="mockup-bar" style="width:64%;"></div>
+              </div>
+            </div>
+            <div class="sample-body">
+              <h2 class="card-title">Kinetix Physio Clinic</h2>
+              <p>
+                Clean clinic &amp; wellness concept pairing treatment flip cards with a calm, accessible first-visit walkthrough.
+              </p>
+              <div class="sample-note">
+                Placeholder demo — swap in practitioner bios, clinic hours, and direct inquiry details.
+              </div>
+              <div class="sample-actions">
+                <button type="button" class="btn btn--primary btn--sm" data-preview-sample="kinetix-physio">
+                  Preview Concept
+                </button>
+                <a class="btn btn--ghost btn--sm" href="contact.html?sample=Kinetix%20Physio%20Clinic&amp;type=Local%20Service%20Website">
+                  Request Similar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 4: Interactive UI -->
+          <article class="sample-card" data-sample-card data-category="interactive" data-reveal>
+            <div class="sample-visual sample-visual--amber">
+              <div class="sample-visual-top">
+                <span class="sample-tag">Interactive UI</span>
+                <span class="sample-placeholder-pill">Sample Concept</span>
+              </div>
+              <div class="sample-mockup-bars" aria-hidden="true">
+                <div class="mockup-tiles mockup-tiles--orbit"><i></i><i></i><i></i></div>
+                <div class="mockup-bar mockup-bar--amber"></div>
+                <div class="mockup-bar" style="width:84%;"></div>
+                <div class="mockup-bar" style="width:72%;"></div>
+              </div>
+            </div>
+            <div class="sample-body">
+              <h2 class="card-title">RoastCraft Roastery Hub</h2>
+              <p>
+                Specialty coffee showcase featuring interactive tasting-note flips, brew ratio guides, and wholesale inquiry pop-ups.
+              </p>
+              <div class="sample-note">
+                Placeholder demo — great blueprint for cafes, roasteries, and artisan product catalogs.
+              </div>
+              <div class="sample-actions">
+                <button type="button" class="btn btn--amber btn--sm" data-preview-sample="roastcraft-configurator">
+                  Preview Concept
+                </button>
+                <a class="btn btn--ghost btn--sm" href="contact.html?sample=RoastCraft%20Roastery%20Hub&amp;type=Interactive%20UI%20%2F%20Portfolio">
+                  Request Similar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 5: Retail & Boutiques -->
+          <article class="sample-card" data-sample-card data-category="retail" data-reveal data-reveal-delay="1">
+            <div class="sample-visual sample-visual--amber">
+              <div class="sample-visual-top">
+                <span class="sample-tag">Retail &amp; Boutiques</span>
+                <span class="sample-placeholder-pill">Sample Concept</span>
+              </div>
+              <div class="sample-mockup-bars" aria-hidden="true">
+                <div class="mockup-tiles mockup-tiles--shop"><i></i><i></i><i></i></div>
+                <div class="mockup-bar mockup-bar--amber"></div>
+                <div class="mockup-bar" style="width:90%;"></div>
+                <div class="mockup-bar" style="width:54%;"></div>
+              </div>
+            </div>
+            <div class="sample-body">
+              <h2 class="card-title">NovaStay Curated Venues</h2>
+              <p>
+                Boutique stays &amp; event space showcase with floating space highlight tags and pop-up amenity breakdown modals.
+              </p>
+              <div class="sample-note">
+                Placeholder demo — wired cleanly to email (webxforyou.in@gmail.com) and social DM inquiries.
+              </div>
+              <div class="sample-actions">
+                <button type="button" class="btn btn--amber btn--sm" data-preview-sample="novastay-venues">
+                  Preview Concept
+                </button>
+                <a class="btn btn--ghost btn--sm" href="contact.html?sample=NovaStay%20Curated%20Venues&amp;type=Retail%20%2F%20Boutique%20Storefront">
+                  Request Similar
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sample 6: Interactive UI -->
+          <article class="sample-card" data-sample-card data-category="interactive" data-reveal data-reveal-delay="2">
+            <div class="sample-visual sample-visual--lime">
+              <div class="sample-visual-top">
+                <span class="sample-tag">Interactive UI</span>
+                <span class="sample-placeholder-pill">Sample Concept</span>
+              </div>
+              <div class="sample-mockup-bars" aria-hidden="true">
+                <div class="mockup-tiles mockup-tiles--orbit"><i></i><i></i><i></i></div>
+                <div class="mockup-bar mockup-bar--accent"></div>
+                <div class="mockup-bar" style="width:80%;"></div>
+                <div class="mockup-bar" style="width:70%;"></div>
+              </div>
+            </div>
+            <div class="sample-body">
+              <h2 class="card-title">Lumen Architecture Studio</h2>
+              <p>
+                Editorial portfolio with 3D capability cards, smooth scroll reveals, and an in-page case study reader modal.
+              </p>
+              <div class="sample-note">
+                Placeholder demo — built for creative studios, architects, and consultants.
+              </div>
+              <div class="sample-actions">
+                <button type="button" class="btn btn--primary btn--sm" data-preview-sample="lumen-studio-ui">
+                  Preview Concept
+                </button>
+                <a class="btn btn--ghost btn--sm" href="contact.html?sample=Lumen%20Architecture%20Studio&amp;type=Interactive%20UI%20%2F%20Portfolio">
+                  Request Similar
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="section section--compact">
+      <div class="container">
+        <div class="cta-banner" data-reveal>
+          <div style="max-width: 600px;">
+            <span class="eyebrow eyebrow--amber">Custom Tailored</span>
+            <h2 class="section-title" style="margin-bottom: 10px;">Want One of These Concepts Built for Your Brand?</h2>
+            <p class="section-lead">
+              Tell us which layout caught your eye, and we will customize the colors, copy, animations, and handover model around your business.
+            </p>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a class="btn btn--primary" href="contact.html">Start Your Brief →</a>
+            <a class="btn btn--secondary" href="process.html">See How Handover Works</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html" aria-label="WebXForYou Home">
+            <span class="brand-mark">
+              <img
+                class="brand-logo"
+                src="./assets/logo.png"
+                alt=""
+                width="50"
+                height="50"
+                loading="lazy"
+                decoding="async"
+              >
+            </span>
+            <span class="brand-name">Web<span>X</span>ForYou</span>
+          </a>
+          <p class="card-text" style="margin-top:14px; max-width:34ch;">
+            Bespoke business websites, interactive storefronts, and smooth motion design—crafted to elevate modern brands.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home Showcase</a></li>
+            <li><a href="work.html">Work &amp; Samples</a></li>
+            <li><a href="process.html">Process &amp; Plans</a></li>
+            <li><a href="contact.html">Start a Project</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Direct Contact</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:webxforyou.in@gmail.com">webxforyou.in@gmail.com</a></li>
+            <li><a href="contact.html">Interactive Inquiry Form</a></li>
+            <li><a href="process.html#ownership">Handover &amp; Ownership</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Follow WebXForYou</h3>
+          <p class="footer-note">Connect with WebXForYou on your preferred platform.</p>
+          <div class="social-pills">
+            <a class="social-pill" href="https://www.facebook.com/webxforyou" target="_blank" rel="noopener noreferrer" aria-label="WebXForYou on Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.7V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1V11H7.7v3h2.7v8h3.1z" />
+              </svg>
+            </a>
+            <a class="social-pill" href="https://www.instagram.com/webxforyou/" target="_blank" rel="noopener noreferrer" aria-label="WebXForYou on Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a class="social-pill" href="https://www.threads.com/@webxforyou" target="_blank" rel="noopener noreferrer" aria-label="WebXForYou on Threads">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 12c0-4.4-3.1-7.5-7-7.5S5 7.6 5 12s3.1 7.5 7 7.5c2.5 0 4.6-1 5.9-2.8" />
+                <path d="M15.2 12.2c0-2-1.3-3.2-3.2-3.2-1.8 0-3 1.2-3 2.9 0 1.8 1.3 3 3.1 3 1.9 0 3.1-1.2 3.1-3.1v-1.2c0-2.1 1.4-3.1 2.8-2.2" />
+              </svg>
+            </a>
+            <a class="social-pill" href="https://x.com/WebXForYou" target="_blank" rel="noopener noreferrer" aria-label="WebXForYou on X (Twitter)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.2 3H21l-6.5 7.4L22 21h-5.9l-4.6-6-5.3 6H3.4l7-8L3 3h6l4.2 5.5L18.2 3zm-1 16.2h1.6L8 4.7H6.3l10.9 14.5z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> WebXForYou — Custom Web &amp; Interactive UI Studio. All rights reserved.</span>
+        <span>Email: <a class="text-lime" href="mailto:webxforyou.in@gmail.com">webxforyou.in@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Pop-Up Modal -->
+  <div class="modal" id="site-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog" tabindex="-1">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow" id="modal-eyebrow" style="margin-bottom:10px;">Preview</span>
+          <h2 id="modal-title" style="font-size:1.55rem;">Sample Title</h2>
+        </div>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer" id="modal-footer"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/showcase.js"></script>
+</body>
+</html>

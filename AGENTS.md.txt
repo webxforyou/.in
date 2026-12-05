@@ -1,0 +1,11 @@
+# Project Rules for WebXForYou
+
+- **Stack:** Use clean, modern vanilla HTML5, CSS3, and JavaScript only. Do not install heavy frameworks or build tools unless explicitly asked.
+- **Brand & Contact:** Brand name is **WebXForYou**, email is `webxforyou.in@gmail.com`, and social links are:
+  - Facebook: https://www.facebook.com/webxforyou
+  - Instagram: https://www.instagram.com/webxforyou/
+  - Threads: https://www.threads.com/@webxforyou
+  - X/Twitter: https://x.com/WebXForYou
+- **Visual Style:** Deep charcoal backgrounds, off-white/silver text, **neon lime** primary accents, and **amber** secondary accents.
+- **Animations & Performance:** Favor smooth 3D flip cards, pop-up modals, and gentle up-down motion built with `transform` and `opacity`. Do NOT add glitch or screen-crash animations to `index.html`. Always include `@media (prefers-reduced-motion: reduce)` and keep layouts responsive for mobile and desktop.
+- **Scope:** Keep changes focused on what is requested and avoid touching unrelated files.

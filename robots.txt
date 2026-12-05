@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://webxforyou.github.io/.in/sitemap.xml
